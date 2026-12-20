@@ -1,0 +1,5 @@
+case_id,subject,message,expected_category,expected_department,expected_urgency,purpose
+S01,Excavator purchase,I am considering an excavator for site work. What specifications do you need?,Sales,Sales,Low,Product inquiry
+S02,Pump breakdown,Our production pump has stopped and the line is down.,Technical Support,Service,High,Urgent equipment problem
+S03,Invoice difference,The amount received differs from the invoice. Please help verify.,Billing,Finance,Medium,Billing review
+S04,Office opening hours,What are your office hours on Saturday?,General,Customer Support,Low,Routine general inquiry
